@@ -32,3 +32,7 @@ Massen-Export aller 200 Fahrten (19,5 MB, bis 291 KB je Datei) am 2026-11-11 ver
 Noch ungetestet: Koppeln aus der App heraus, andere Geräte als BSC300.
 
 Lehre aus dem Nachladen: Index-Felder der Listenanfrage sind Protobuf-Varints (ab 128 zwei Byte), sonst schweigt das Gerät; Einträge hinter dem Listenende sind Müll (Gesamtzahl aus LIST_NUM_GET beachten).
+
+## Lizenz
+
+[MIT](LICENSE)
